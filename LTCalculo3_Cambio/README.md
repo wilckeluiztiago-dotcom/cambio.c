@@ -60,7 +60,7 @@ LTCalculo3_Cambio/
 │   ├── Makefile             # Build system
 │   └── libltcalculo3.so     # Biblioteca compilada
 ├── python_modules/          # Módulos Python
-│   ├── wrapper_c.py         # Interface ctypes (PORTUGUÊS)
+│   ├── wrapper_c.py         # Interface ctypes
 │   ├── dados.py             # Coleta dados históricos
 │   ├── modelagem.py         # Modelos estocásticos
 │   └── visualizacao.py      # Gráficos e dashboard
