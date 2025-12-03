@@ -1,0 +1,1 @@
+# Módulo Python __init__.py
